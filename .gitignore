@@ -1,0 +1,20 @@
+# Gradle / Android build artifacts
+.gradle/
+.kotlin/
+.idea/
+*.iml
+build/
+app/build/
+captures/
+local.properties
+*.hprof
+*.keystore
+*.jks
+
+# Local release outputs (published via GitHub Releases instead)
+dist/*.apk
+dist/*.zip
+
+# OS junk
+.DS_Store
+Thumbs.db
